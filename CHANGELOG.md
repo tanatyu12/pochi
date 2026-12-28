@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.2.1](https://github.com/tanatyu12/pochi/compare/v0.2.0...v0.2.1) (2026-12-28)
+
+
+### Bug Fixes
+
+* **deps:** bump fast-xml-parser and feedsmith ([#17](https://github.com/tanatyu12/pochi/issues/17)) ([69bb2cf](https://github.com/tanatyu12/pochi/commit/69bb2cff033c4716e89ae9c6d1660114bf5caa3f))
+
 ## [0.2.0](https://github.com/tanatyu12/pochi/compare/v0.1.0...v0.2.0) (2026-11-21)
 
 
